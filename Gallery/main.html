@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria Optymalizowana</title>
+    
+    <link rel="preload" as="image" href="1/img1-800.webp" 
+          imagesrcset="1/img1-400.webp 400w, 1/img1-600.webp 600w, 1/img1-800.webp 800w" 
+          imagesizes="(max-width: 600px) 400px, (max-width: 1024px) 600px, 800px">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Moja Galeria Zdjęć</h1>
+    </header>
+
+    <main class="gallery">
+        <picture>
+            <source media="(max-width: 600px)" srcset="1/img1-400.webp"> <source media="(max-width: 1024px)" srcset="1/img1-600.webp"> <source media="(min-width: 1025px)" srcset="1/img1-800.webp"> <img src="1/img1-fallback.jpg" alt="Opis zdjęcia 1"> </picture>
+
+        <picture>
+            <source media="(max-width: 600px)" srcset="2/img2-400.webp">
+            <source media="(max-width: 1024px)" srcset="2/img2-600.webp">
+            <source media="(min-width: 1025px)" srcset="2/img2-800.webp">
+            <img src="2/img2-fallback.jpg" alt="Opis zdjęcia 2" loading="lazy">
+        </picture>
+
+        <picture>
+            <source media="(max-width: 600px)" srcset="3/img3-400.webp">
+            <source media="(max-width: 1024px)" srcset="3/img3-600.webp">
+            <source media="(min-width: 1025px)" srcset="3/img3-800.webp">
+            <img src="3/img3-fallback.jpg" alt="Opis zdjęcia 3" loading="lazy">
+        </picture>
+
+        <picture>
+            <source media="(max-width: 600px)" srcset="4/img4-400.webp">
+            <source media="(max-width: 1024px)" srcset="4/img4-600.webp">
+            <source media="(min-width: 1025px)" srcset="4/img4-800.webp">
+            <img src="4/img4-fallback.jpg" alt="Opis zdjęcia 4" loading="lazy">
+        </picture>
+
+        <picture>
+            <source media="(max-width: 600px)" srcset="5/img5-400.webp">
+            <source media="(max-width: 1024px)" srcset="5/img5-600.webp">
+            <source media="(min-width: 1025px)" srcset="5/img5-800.webp">
+            <img src="5/img5-fallback.jpg" alt="Opis zdjęcia 5" loading="lazy">
+        </picture>
+    </main>
+
+</body>
+</html>
